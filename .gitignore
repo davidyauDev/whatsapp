@@ -70,5 +70,4 @@ yarn-error.log
 .wwebjs_cache
 QR
 chrome-profile
-resources.ts
 /storage/api-docs/*.json
