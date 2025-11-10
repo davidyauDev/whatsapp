@@ -12,8 +12,7 @@ export default class WhatsAppWebSession {
                '--no-sandbox',
                '--disable-setuid-sandbox'
           ],
-          headless: true, // o 'new' según la versión
-          userDataDir: `${process.cwd()}/chrome-profile/${sessionId}` // perfil único por sesión
+          headless: true
      },
      authStrategy: new LocalAuth({
           clientId: sessionId,
